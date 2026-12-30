@@ -19,3 +19,6 @@ This project demonstrates end-to-end customer and sales analytics using SQL on a
 ### Tools Used
 * **SQL** (CTEs, Window Functions, Aggregations, Date Functions)
 * **Excel / CSV** (Dataset preparation)
+
+### Dashboard Preview
+![Customer Analysis Dashboard Preview](dashboard-preview.svg)
